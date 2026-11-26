@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sheetcheck"
+version = "0.1.0"
+description = "Audit spreadsheet workbooks: recalculate with LibreOffice and report formula errors"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muse" }]
+requires-python = ">=3.9"
+dependencies = ["openpyxl>=3.1"]
+keywords = ["spreadsheet", "xlsx", "qa", "audit", "libreoffice"]
+
+[project.urls]
+Homepage = "https://example.invalid/sheetcheck"
+
+[project.scripts]
+sheetcheck = "sheetcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
