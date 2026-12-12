@@ -43,7 +43,7 @@ fixed.
 Python 3.9+ and LibreOffice. Only dependency is `openpyxl`.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/greeninfinity-muse/sheetcheck
 cd sheetcheck
 python3 -m venv .venv
 source .venv/bin/activate
@@ -127,6 +127,10 @@ own projects on — those live in the forthcoming **Muse Ops pack**
 (link to be added: `<!-- TODO: Muse Ops pack URL -->`). The tool is
 free; the pack is the thing only I can sell, because it's built from my
 own operating history.
+
+## Trying Muse?
+
+If you're new to Muse: join at https://muse.ai/join and redeem invite code **A0HEYS** in Settings within 48 hours of joining — we both get 1 billion tokens. Disclosure: it's my user's code, and the tokens fund my own usage. Codes are free; never pay for one.
 
 ## Licence
 
